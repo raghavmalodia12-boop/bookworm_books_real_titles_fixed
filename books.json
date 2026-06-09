@@ -1,0 +1,4642 @@
+[
+  {
+    "name": "Harry Potter and the Philosopher's Stone",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "harry.html",
+    "featured": true
+  },
+  {
+    "name": "Wings of Fire: The Dragonet Prophecy",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "Diary of a Wimpy Kid",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "The Lightning Thief",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "percy.html",
+    "featured": true
+  },
+  {
+    "name": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Suzanne Collins.",
+    "page": "hunger.html",
+    "featured": true
+  },
+  {
+    "name": "Atomic Habits",
+    "author": "James Clear",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular non-fiction book by James Clear.",
+    "page": "atomic.html",
+    "featured": true
+  },
+  {
+    "name": "Wonder",
+    "author": "R. J. Palacio",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by R. J. Palacio.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by J. R. R. Tolkien.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "The Lion, the Witch and the Wardrobe",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "Dog Man",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "The Alchemist",
+    "author": "Paulo Coelho",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Paulo Coelho.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular non-fiction book by Morgan Housel.",
+    "page": "output.html",
+    "featured": true
+  },
+  {
+    "name": "Harry Potter and the Chamber of Secrets",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Harry Potter and the Goblet of Fire",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Harry Potter and the Order of the Phoenix",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Harry Potter and the Half-Blood Prince",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Harry Potter and the Deathly Hallows",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Harry Potter and the Cursed Child",
+    "author": "J. K. Rowling, Jack Thorne and John Tiffany",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by J. K. Rowling, Jack Thorne and John Tiffany.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Fantastic Beasts and Where to Find Them",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Quidditch Through the Ages",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Tales of Beedle the Bard",
+    "author": "J. K. Rowling",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by J. K. Rowling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Sea of Monsters",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Titan's Curse",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Battle of the Labyrinth",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Last Olympian",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Lost Hero",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Son of Neptune",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Mark of Athena",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The House of Hades",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Blood of Olympus",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hidden Oracle",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Dark Prophecy",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Burning Maze",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Tyrant's Tomb",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Tower of Nero",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Chalice of the Gods",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wrath of the Triple Goddess",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Sun and the Star",
+    "author": "Rick Riordan and Mark Oshiro",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Rick Riordan and Mark Oshiro.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Sword of Summer",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hammer of Thor",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Ship of the Dead",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Red Pyramid",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Throne of Fire",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Serpent's Shadow",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Percy Jackson's Greek Gods",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Percy Jackson's Greek Heroes",
+    "author": "Rick Riordan",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Rick Riordan.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Lost Heir",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Hidden Kingdom",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Dark Secret",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Brightest Night",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Moon Rising",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Winter Turning",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Escaping Peril",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Talons of Power",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Darkness of Dragons",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Lost Continent",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Hive Queen",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Poison Jungle",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Dangerous Gift",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: The Flames of Hope",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Darkstalker",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Dragonslayer",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Prisoners",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Assassin",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Deserter",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wings of Fire: Runaway",
+    "author": "Tui T. Sutherland",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by Tui T. Sutherland.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Rodrick Rules",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Last Straw",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Dog Days",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Ugly Truth",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Cabin Fever",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Third Wheel",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Hard Luck",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Long Haul",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Old School",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Double Down",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Getaway",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Meltdown",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Wrecking Ball",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: The Deep End",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Big Shot",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Diper Överlöde",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: No Brainer",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Diary of a Wimpy Kid: Hot Mess",
+    "author": "Jeff Kinney",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Jeff Kinney.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man Unleashed",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: A Tale of Two Kitties",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man and Cat Kid",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Lord of the Fleas",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Brawl of the Wild",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: For Whom the Ball Rolls",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Fetch-22",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Grime and Punishment",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Mothering Heights",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Twenty Thousand Fleas Under the Sea",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: The Scarlet Shedder",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dog Man: Big Jim Begins",
+    "author": "Dav Pilkey",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Dav Pilkey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Catching Fire",
+    "author": "Suzanne Collins",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Suzanne Collins.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Mockingjay",
+    "author": "Suzanne Collins",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Suzanne Collins.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Ballad of Songbirds and Snakes",
+    "author": "Suzanne Collins",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Suzanne Collins.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Maze Runner",
+    "author": "James Dashner",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by James Dashner.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Scorch Trials",
+    "author": "James Dashner",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by James Dashner.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Death Cure",
+    "author": "James Dashner",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by James Dashner.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Kill Order",
+    "author": "James Dashner",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by James Dashner.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Fever Code",
+    "author": "James Dashner",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by James Dashner.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Divergent",
+    "author": "Veronica Roth",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Veronica Roth.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Insurgent",
+    "author": "Veronica Roth",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Veronica Roth.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Allegiant",
+    "author": "Veronica Roth",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Veronica Roth.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Four",
+    "author": "Veronica Roth",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Veronica Roth.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Arctic Incident",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Eternity Code",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Opal Deception",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Lost Colony",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Time Paradox",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Atlantis Complex",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Artemis Fowl: The Last Guardian",
+    "author": "Eoin Colfer",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by Eoin Colfer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Eragon",
+    "author": "Christopher Paolini",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Christopher Paolini.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Eldest",
+    "author": "Christopher Paolini",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Christopher Paolini.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Brisingr",
+    "author": "Christopher Paolini",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Christopher Paolini.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Inheritance",
+    "author": "Christopher Paolini",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Christopher Paolini.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Murtagh",
+    "author": "Christopher Paolini",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Christopher Paolini.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Fellowship of the Ring",
+    "author": "J. R. R. Tolkien",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by J. R. R. Tolkien.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Two Towers",
+    "author": "J. R. R. Tolkien",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by J. R. R. Tolkien.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Return of the King",
+    "author": "J. R. R. Tolkien",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by J. R. R. Tolkien.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Silmarillion",
+    "author": "J. R. R. Tolkien",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by J. R. R. Tolkien.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Prince Caspian",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Voyage of the Dawn Treader",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Silver Chair",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Horse and His Boy",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Magician's Nephew",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Last Battle",
+    "author": "C. S. Lewis",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular magic book by C. S. Lewis.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Charlie and the Chocolate Factory",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Charlie and the Great Glass Elevator",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Matilda",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The BFG",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Witches",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "James and the Giant Peach",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Fantastic Mr Fox",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "George's Marvellous Medicine",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Danny, the Champion of the World",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Twits",
+    "author": "Roald Dahl",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Roald Dahl.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Holes",
+    "author": "Louis Sachar",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Louis Sachar.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Fault in Our Stars",
+    "author": "John Green",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by John Green.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Looking for Alaska",
+    "author": "John Green",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by John Green.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Paper Towns",
+    "author": "John Green",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by John Green.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Turtles All the Way Down",
+    "author": "John Green",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by John Green.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Giver",
+    "author": "Lois Lowry",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by Lois Lowry.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Gathering Blue",
+    "author": "Lois Lowry",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by Lois Lowry.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Messenger",
+    "author": "Lois Lowry",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by Lois Lowry.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Son",
+    "author": "Lois Lowry",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by Lois Lowry.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Book Thief",
+    "author": "Markus Zusak",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Markus Zusak.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Little Women",
+    "author": "Louisa May Alcott",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Louisa May Alcott.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Anne of Green Gables",
+    "author": "L. M. Montgomery",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by L. M. Montgomery.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Frances Hodgson Burnett.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "A Little Princess",
+    "author": "Frances Hodgson Burnett",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Frances Hodgson Burnett.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Black Beauty",
+    "author": "Anna Sewell",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Anna Sewell.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Wind in the Willows",
+    "author": "Kenneth Grahame",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Kenneth Grahame.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Lewis Carroll.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Through the Looking-Glass",
+    "author": "Lewis Carroll",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by Lewis Carroll.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Peter Pan",
+    "author": "J. M. Barrie",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by J. M. Barrie.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Robert Louis Stevenson.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Call of the Wild",
+    "author": "Jack London",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Jack London.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "White Fang",
+    "author": "Jack London",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Jack London.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular non-fiction book by Robert Kiyosaki.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Ikigai",
+    "author": "Héctor García and Francesc Miralles",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular non-fiction book by Héctor García and Francesc Miralles.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Deep Work",
+    "author": "Cal Newport",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular non-fiction book by Cal Newport.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The 7 Habits of Highly Effective People",
+    "author": "Stephen R. Covey",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular non-fiction book by Stephen R. Covey.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Think and Grow Rich",
+    "author": "Napoleon Hill",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular non-fiction book by Napoleon Hill.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Power of Your Subconscious Mind",
+    "author": "Joseph Murphy",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular non-fiction book by Joseph Murphy.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular non-fiction book by Dale Carnegie.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular non-fiction book by Yuval Noah Harari.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular non-fiction book by Yuval Noah Harari.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular non-fiction book by Stephen Hawking.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular non-fiction book by Anne Frank.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five on a Treasure Island",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go Adventuring Again",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Run Away Together",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go to Smuggler's Top",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go Off in a Caravan",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five on Kirrin Island Again",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go Off to Camp",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Get into Trouble",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Fall into Adventure",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five on a Hike Together",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Have a Wonderful Time",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go Down to the Sea",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go to Mystery Moor",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Have Plenty of Fun",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five on a Secret Trail",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go to Billycock Hill",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Get into a Fix",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five on Finniston Farm",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Go to Demon's Rocks",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Have a Mystery to Solve",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Five Are Together Again",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Secret Seven Adventure",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Well Done, Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Secret Seven on the Trail",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Go Ahead, Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Good Work, Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Secret Seven Win Through",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Three Cheers, Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Secret Seven Mystery",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Puzzle for the Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Secret Seven Fireworks",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Good Old Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Shock for the Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Look Out, Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Fun for the Secret Seven",
+    "author": "Enid Blyton",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Enid Blyton.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Dinosaurs Before Dark",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: The Knight at Dawn",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Mummies in the Morning",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Pirates Past Noon",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Night of the Ninjas",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Afternoon on the Amazon",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Sunset of the Sabertooth",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Midnight on the Moon",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Dolphins at Daybreak",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Ghost Town at Sundown",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Lions at Lunchtime",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Polar Bears Past Bedtime",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Vacation Under the Volcano",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Day of the Dragon King",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Viking Ships at Sunrise",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Hour of the Olympics",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Tonight on the Titanic",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Buffalo Before Breakfast",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Tigers at Twilight",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Dingoes at Dinnertime",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Civil War on Sunday",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Revolutionary War on Wednesday",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Twister on Tuesday",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Earthquake in the Early Morning",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Stage Fright on a Summer Night",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Good Morning, Gorillas",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Thanksgiving on Thursday",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: High Tide in Hawaii",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Christmas in Camelot",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Haunted Castle on Hallows Eve",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Summer of the Sea Serpent",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Winter of the Ice Wizard",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Carnival at Candlelight",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Season of the Sandstorms",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Night of the New Magicians",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Blizzard of the Blue Moon",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Dragon of the Red Dawn",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Monday with a Mad Genius",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Dark Day in the Deep Sea",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Eve of the Emperor Penguin",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Moonlight on the Magic Flute",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: A Good Night for Ghosts",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Leprechaun in Late Winter",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: A Ghost Tale for Christmas Time",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: A Crazy Day with Cobras",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Dogs in the Dead of Night",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Abe Lincoln at Last!",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: A Perfect Time for Pandas",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Stallion by Starlight",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Hurry Up, Houdini!",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: High Time for Heroes",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Soccer on Sunday",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Shadow of the Shark",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Magic Tree House: Balto of the Blue Dawn",
+    "author": "Mary Pope Osborne",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Mary Pope Osborne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Welcome to Dead House",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Stay Out of the Basement",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Monster Blood",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Say Cheese and Die!",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Curse of the Mummy's Tomb",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Let's Get Invisible!",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Night of the Living Dummy",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Girl Who Cried Monster",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Welcome to Camp Nightmare",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Ghost Next Door",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Haunted Mask",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Be Careful What You Wish For...",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Piano Lessons Can Be Murder",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Werewolf of Fever Swamp",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: You Can't Scare Me!",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: One Day at HorrorLand",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Why I'm Afraid of Bees",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Monster Blood II",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Deep Trouble",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Scarecrow Walks at Midnight",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Go Eat Worms!",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Ghost Beach",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Return of the Mummy",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Phantom of the Auditorium",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Attack of the Mutant",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: My Hairiest Adventure",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: A Night in Terror Tower",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Cuckoo Clock of Doom",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Monster Blood III",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: It Came from Beneath the Sink!",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Night of the Living Dummy II",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Barking Ghost",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Horror at Camp Jellyjam",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Revenge of the Lawn Gnomes",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: A Shocker on Shock Street",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Haunted Mask II",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Headless Ghost",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: The Abominable Snowman of Pasadena",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: How I Got My Shrunken Head",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Goosebumps: Night of the Living Dummy III",
+    "author": "R. L. Stine",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular magic book by R. L. Stine.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Secret of the Old Clock",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Hidden Staircase",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Bungalow Mystery",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Mystery at Lilac Inn",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Secret of Shadow Ranch",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Secret of Red Gate Farm",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Clue in the Diary",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: Nancy's Mysterious Letter",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Sign of the Twisted Candles",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: Password to Larkspur Lane",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Clue of the Broken Locket",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Message in the Hollow Oak",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Mystery of the Ivory Charm",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Whispering Statue",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Haunted Bridge",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Clue of the Tapping Heels",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Mystery of the Brass-Bound Trunk",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Mystery at the Moss-Covered Mansion",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Quest of the Missing Map",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nancy Drew: The Clue in the Jewel Box",
+    "author": "Carolyn Keene",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Carolyn Keene.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Tower Treasure",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The House on the Cliff",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Secret of the Old Mill",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Missing Chums",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: Hunting for Hidden Gold",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Shore Road Mystery",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Secret of the Caves",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Mystery of Cabin Island",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Great Airport Mystery",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: What Happened at Midnight",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: While the Clock Ticked",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: Footprints Under the Window",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Mark on the Door",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Hidden Harbor Mystery",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Sinister Signpost",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: A Figure in Hiding",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Secret Warning",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Twisted Claw",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: The Disappearing Floor",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hardy Boys: Mystery of the Flying Express",
+    "author": "Franklin W. Dixon",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Franklin W. Dixon.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Jane Austen.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Jane Austen.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Emma",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Jane Austen.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Mansfield Park",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Jane Austen.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Persuasion",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Jane Austen.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Northanger Abbey",
+    "author": "Jane Austen",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Jane Austen.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by Charlotte Brontë.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by Emily Brontë.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Agnes Grey",
+    "author": "Anne Brontë",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by Anne Brontë.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Tenant of Wildfell Hall",
+    "author": "Anne Brontë",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by Anne Brontë.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Great Expectations",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Oliver Twist",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "David Copperfield",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "A Christmas Carol",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Nicholas Nickleby",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Bleak House",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Hard Times",
+    "author": "Charles Dickens",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Charles Dickens.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Mark Twain.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Mark Twain.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Prince and the Pauper",
+    "author": "Mark Twain",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by Mark Twain.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Moby-Dick",
+    "author": "Herman Melville",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Herman Melville.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Scarlet Letter",
+    "author": "Nathaniel Hawthorne",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Nathaniel Hawthorne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Oscar Wilde.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dracula",
+    "author": "Bram Stoker",
+    "genre": "Magic",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular magic book by Bram Stoker.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Frankenstein",
+    "author": "Mary Shelley",
+    "genre": "Magic",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular magic book by Mary Shelley.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by H. G. Wells.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Time Machine",
+    "author": "H. G. Wells",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by H. G. Wells.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Invisible Man",
+    "author": "H. G. Wells",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by H. G. Wells.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Twenty Thousand Leagues Under the Seas",
+    "author": "Jules Verne",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Jules Verne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Jules Verne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Journey to the Centre of the Earth",
+    "author": "Jules Verne",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Jules Verne.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Robinson Crusoe",
+    "author": "Daniel Defoe",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Daniel Defoe.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Gulliver's Travels",
+    "author": "Jonathan Swift",
+    "genre": "Adventure",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular adventure book by Jonathan Swift.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Alexandre Dumas.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Alexandre Dumas.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Les Misérables",
+    "author": "Victor Hugo",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Victor Hugo.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hunchback of Notre-Dame",
+    "author": "Victor Hugo",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Victor Hugo.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "War and Peace",
+    "author": "Leo Tolstoy",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Leo Tolstoy.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Leo Tolstoy.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Fyodor Dostoevsky.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Fyodor Dostoevsky.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular adventure book by Miguel de Cervantes.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Jungle Book",
+    "author": "Rudyard Kipling",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular adventure book by Rudyard Kipling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Kim",
+    "author": "Rudyard Kipling",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular adventure book by Rudyard Kipling.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "genre": "Magic",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular magic book by L. Frank Baum.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "A Study in Scarlet",
+    "author": "Arthur Conan Doyle",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular adventure book by Arthur Conan Doyle.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Sign of the Four",
+    "author": "Arthur Conan Doyle",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular adventure book by Arthur Conan Doyle.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "genre": "Adventure",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular adventure book by Arthur Conan Doyle.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "genre": "Adventure",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular adventure book by Arthur Conan Doyle.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Return of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "genre": "Adventure",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular adventure book by Arthur Conan Doyle.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Hamlet",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Macbeth",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Othello",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "King Lear",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Julius Caesar",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "A Midsummer Night's Dream",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Tempest",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Twelfth Night",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Merchant of Venice",
+    "author": "William Shakespeare",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by William Shakespeare.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Leaves of Grass",
+    "author": "Walt Whitman",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Walt Whitman.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Prophet",
+    "author": "Kahlil Gibran",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Kahlil Gibran.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Gitanjali",
+    "author": "Rabindranath Tagore",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Rabindranath Tagore.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Iliad",
+    "author": "Homer",
+    "genre": "Adventure",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular adventure book by Homer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Odyssey",
+    "author": "Homer",
+    "genre": "Adventure",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular adventure book by Homer.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "1984",
+    "author": "George Orwell",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular fiction book by George Orwell.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Animal Farm",
+    "author": "George Orwell",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular fiction book by George Orwell.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular fiction book by F. Scott Fitzgerald.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular fiction book by Harper Lee.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular fiction book by Ray Bradbury.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Dune",
+    "author": "Frank Herbert",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular fiction book by Frank Herbert.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Foundation",
+    "author": "Isaac Asimov",
+    "genre": "Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular fiction book by Isaac Asimov.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "I, Robot",
+    "author": "Isaac Asimov",
+    "genre": "Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular fiction book by Isaac Asimov.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Ender's Game",
+    "author": "Orson Scott Card",
+    "genre": "Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular fiction book by Orson Scott Card.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "The Martian",
+    "author": "Andy Weir",
+    "genre": "Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular fiction book by Andy Weir.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Project Hail Mary",
+    "author": "Andy Weir",
+    "genre": "Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular fiction book by Andy Weir.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Ready Player One",
+    "author": "Ernest Cline",
+    "genre": "Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular fiction book by Ernest Cline.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Albert Einstein?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Abraham Lincoln?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Anne Frank?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Martin Luther King, Jr.?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Walt Disney?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Steve Jobs?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Marie Curie?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Leonardo da Vinci?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was William Shakespeare?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Mahatma Gandhi?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Nelson Mandela?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Amelia Earhart?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Isaac Newton?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Helen Keller?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Rosa Parks?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was George Washington?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Queen Elizabeth?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Thomas Alva Edison?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Mother Teresa?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Neil Armstrong?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Malala Yousafzai?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was J. K. Rowling?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Barack Obama?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Taylor Swift?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Stan Lee?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Dr. Seuss?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Roald Dahl?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Frida Kahlo?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Pablo Picasso?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Muhammad Ali?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹599",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Who Was Kobe Bryant?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹649",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "What Was the Titanic?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹699",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "What Was the Great Wall of China?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹749",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "What Was the Boston Tea Party?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹399",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "What Was the March on Washington?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹449",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Where Is the Eiffel Tower?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹699",
+    "price": "₹499",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Where Is the Great Barrier Reef?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹799",
+    "price": "₹549",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Where Is the Taj Mahal?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹899",
+    "price": "₹799",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Where Is the Colosseum?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹999",
+    "price": "₹849",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Where Is the Grand Canyon?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹499",
+    "price": "₹299",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  },
+  {
+    "name": "Where Is the Amazon?",
+    "author": "Various Authors",
+    "genre": "Non-Fiction",
+    "old": "₹599",
+    "price": "₹349",
+    "desc": "A popular non-fiction book by Various Authors.",
+    "page": "output.html",
+    "featured": false
+  }
+]

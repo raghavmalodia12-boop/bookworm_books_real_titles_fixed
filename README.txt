@@ -1,0 +1,1 @@
+Bookworm website updated. The Books page shows only featured popular books before search, and searches 464 book records with real titles and authors. No 'Popular Book 1' style placeholders are used.
